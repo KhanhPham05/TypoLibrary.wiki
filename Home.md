@@ -83,3 +83,8 @@ Finally, reload the Gradle project.
 TL;DR : [click here](https://github.com/KhanhPham05/TypoLibrary/packages)
 
 In order to see what the latest version is, you can visit the link: https://github.com/KhanhPham05/TypoLibrary/packages
+
+
+### (Optional) Get the source jar
+Go to the link in [the previous section](#optional-view-version-list) then find the `typolibrary-VERSION-source.jar` and save the source jar.
+Then go to the IDE and locate the directory where the imported library jar is located. Finally, move the newly downloaded source jar to that directory (it should stand next to the `typolib-VERSION_mapped_MAPPING.jar`)
