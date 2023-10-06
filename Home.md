@@ -4,13 +4,13 @@ Welcome to the TypoLibrary wiki!
 This wiki page will show you how you can use the TypoLibrary in dev environment.
 
 ## Installation Guide
-Before you can install the library and use it as your project's dependency. You need to have a github token.
+Before you can install the library and use it as your project's dependency. You need to have a GitHub token.
 
 ### The `gradle.properties` file
 
-In order to keep your github token secret and safe. You need to put it somewhere inside your pc, not in the project directory. Therefore, the "external" `gradle.properties` file is required.
+In order to keep your GitHub token secret and safe. You need to put it somewhere inside your pc, not in the project directory. Therefore, the "external" `gradle.properties` file is required.
  
-#### Set the `GRADLE_USER_HOME` Enviornment Variable
+#### Set the `GRADLE_USER_HOME` Environment Variable
 
 This is not a compulsory step, but it is recommended to do.
 
@@ -25,7 +25,7 @@ This is not a compulsory step, but it is recommended to do.
 #### The Last Steps
 5. Go to the directory that you just used to set the `GRADLE_USER_HOME` property and create the `gradle.properties` file.
 
-6. Fill the file with 2 following lines :
+6. Fill the file with 2 following lines:
 
 ```gradle
 username = YourGitHubUserName
@@ -43,3 +43,43 @@ token = TheTokenGoesHere
 
 4. Copy the generated token and **make sure to save it in the [`gradle.properties` file](#the-gradleproperties-file).** because you won't be able to see it again.
 
+
+### Import the library as dependency.
+
+Now go to your project and open the `build.gradle` file.
+
+Add this line to the `repositories` block:
+```gradle
+repositories {
+    // Add these following lines.
+    maven {
+        url = uri("https://maven.gkp.github.com/KhanhPham05/TypoLibrary)
+        credentials {
+            username = property('username')
+            password = property('token')
+        }
+    }
+}
+```
+
+After that you add this to the `dependencies` block (**make sure to put it below the `minecraft` dependency**):
+```gradle
+dependencies {
+    minecraft ....
+    
+    //Add these following lines.
+    implementation fg.deobf("com.khanhtypo:typolibrary:${typo-lib-version}) {
+        transitive false
+    }
+
+}
+```
+
+After that you add the `typo-lib-version` property to your `gradle.properties` file. The value should be the latest version of the library.
+
+Finally, reload the Gradle project.
+
+### (Optional) View version list
+TL;DR : [click here](https://github.com/KhanhPham05/TypoLibrary/packages)
+
+In order to see what the latest version is, you can visit the link: https://github.com/KhanhPham05/TypoLibrary/packages
