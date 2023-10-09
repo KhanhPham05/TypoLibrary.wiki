@@ -68,7 +68,7 @@ dependencies {
     minecraft ....
     
     //Add these following lines.
-    implementation fg.deobf("com.khanhtypo:typolibrary:${typo-lib-version}) {
+    implementation fg.deobf("com.khanhtypo:typolibrary:${typo-lib-version}") {
         transitive false
     }
 
