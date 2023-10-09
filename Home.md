@@ -68,14 +68,14 @@ dependencies {
     minecraft ....
     
     //Add these following lines.
-    implementation fg.deobf("com.khanhtypo:typolibrary:${typo-lib-version}") {
+    implementation fg.deobf("com.khanhtypo:typolibrary:${typo_lib_version}") {
         transitive false
     }
 
 }
 ```
 
-After that you add the `typo-lib-version` property to your `gradle.properties` file. The value should be the latest version of the library.
+After that you add the `typo_lib_version` property to your `gradle.properties` file. The value should be the latest version of the library.
 
 Finally, reload the Gradle project.
 
