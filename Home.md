@@ -53,7 +53,7 @@ Add this line to the `repositories` block:
 repositories {
     // Add these following lines.
     maven {
-        url = uri("https://maven.gkp.github.com/KhanhPham05/TypoLibrary")
+        url = uri("https://maven.pkg.github.com/KhanhPham05/TypoLibrary")
         credentials {
             username = property('username')
             password = property('token')
