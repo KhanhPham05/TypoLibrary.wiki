@@ -80,9 +80,7 @@ After that you add the `typo_lib_version` property to your `gradle.properties` f
 Finally, reload the Gradle project.
 
 ### (Optional) View version list
-TL;DR : [click here](https://github.com/KhanhPham05/TypoLibrary/packages)
-
-In order to see what the latest version is, you can visit the link: https://github.com/KhanhPham05/TypoLibrary/packages
+In order to see what the latest version is, you can visit the link: https://github.com/KhanhPham05/TypoLibrary/packages/1957131
 
 
 ### (Optional) Get the source jar
